@@ -8,96 +8,96 @@
     "encoder": {
       "description": "",
       "runtime": "native",
-      "version": "6.1.13",
-      "base": "https://github.com/oxrion/protection-releases/releases/download/v6.1.13",
+      "version": "6.1.14",
+      "base": "https://github.com/oxrion/protection-releases/releases/download/v6.1.14",
       "artifacts": {
         "linux-x64": {
           "file": "encoder-linux-x64",
-          "sha256": "3d10d9aa6ec7e4046274652ac275f442a9efa4ca28cefe2828b2846a8eb85bb3"
+          "sha256": "546f68a173cbce19635e1f33954be00fd41719df737e3ef1ccfe705064559998"
         },
         "macos-arm64": {
           "file": "encoder-macos-arm64",
-          "sha256": "e5db320ea61d119f67809d7a2eb24fa5edebef859bc56535e94fe35b539723d6"
+          "sha256": "2fa340e1a8e39de3ef4235d6390195e75fde4760df34730a177d88261784cf50"
         },
         "macos-x64": {
           "file": "encoder-macos-x64",
-          "sha256": "80cae5fd395f664c8f5a78060b6e2b0e3066e63205e1660f2a24067443a1988c"
+          "sha256": "2f18fcacee0f848b8fc8a81c09dc508e12a47ac99cf445fb506e1933be0d2374"
         },
         "windows-x64": {
           "file": "encoder-windows-x64.exe",
-          "sha256": "6c313adfa32fce78f008959f22d8a82e313a003befe8af2ffbb4edcffb507160"
+          "sha256": "0b27b3c243e72391fd3ab86958b519f656fc36b01403878780ba5db6933a44ed"
         }
       }
     },
     "keygen": {
       "description": "",
       "runtime": "native",
-      "version": "6.1.13",
-      "base": "https://github.com/oxrion/protection-releases/releases/download/v6.1.13",
+      "version": "6.1.14",
+      "base": "https://github.com/oxrion/protection-releases/releases/download/v6.1.14",
       "artifacts": {
         "linux-x64": {
           "file": "keygen-linux-x64",
-          "sha256": "37a8bb95557beecb398caf3d13b7237b1973fc9e9ca4924c192e35d5bd5165f3"
+          "sha256": "097fd3d83ea574dd0024ed72b04f196506bf6877f3aaff785a226a3f8e9580ae"
         },
         "macos-arm64": {
           "file": "keygen-macos-arm64",
-          "sha256": "0c72fcdcdb84ec60283dd180c37cef249dd2280b8ef2cecbfd38322798673f90"
+          "sha256": "89bfa8330bdc4123c01cfc4d3a88ad5518d01592e206c5ec0d6c35d8652d80ed"
         },
         "macos-x64": {
           "file": "keygen-macos-x64",
-          "sha256": "dcf67c55a79f597b451162fb235c573efc2a8c79e1c729f226e167d2d55e9c42"
+          "sha256": "2e9c64509ca9046c66472769d1b4042d477b6b8bd8d8a765043213dd54cdfe8f"
         },
         "windows-x64": {
           "file": "keygen-windows-x64.exe",
-          "sha256": "bf7f42622baf554278c57c699f187288fb3495f37651b545cd66e75c1f0ecbbf"
+          "sha256": "ad2ce61178524c0bfe9f93edb9f20dfeff656e3afbe0330ae8f528a815fc7fc6"
         }
       }
     },
     "licenser": {
       "description": "",
       "runtime": "native",
-      "version": "6.1.13",
-      "base": "https://github.com/oxrion/protection-releases/releases/download/v6.1.13",
+      "version": "6.1.14",
+      "base": "https://github.com/oxrion/protection-releases/releases/download/v6.1.14",
       "artifacts": {
         "linux-x64": {
           "file": "licenser-linux-x64",
-          "sha256": "c9983744eec75cd6556f5f7d3a4b0eb2318f30c57746f1045798b5f8a19ab556"
+          "sha256": "26ebc33e44239b7f845dda8899e8ce8943defc8f03fdd6029c1299bbfbf3c471"
         },
         "macos-arm64": {
           "file": "licenser-macos-arm64",
-          "sha256": "cee6706af2ef69719929b1658e17ad51b03c875c6833b48c6cf29eb1504e3c4f"
+          "sha256": "c8036096d7c3e852fe3068bfbb6603ed51bb44e5583811d28894dcbeab0c1937"
         },
         "macos-x64": {
           "file": "licenser-macos-x64",
-          "sha256": "45491ece26ba2f1b24dadc03d110568b8746f860b3d07116fd4dce696810dd47"
+          "sha256": "51b5cb134ff670d08350ef051d6989e9bcda583a573ec23ff6d2b2929b95cb01"
         },
         "windows-x64": {
           "file": "licenser-windows-x64.exe",
-          "sha256": "fe6745395b189ed5850498d23b3d38e90c4019966ef2a9e98550f4583694d346"
+          "sha256": "59908edca4ceb4e2d30797dc44bbf5764d702049f7c3e3e4ec391f5762e30cec"
         }
       }
     },
     "recovery": {
       "description": "",
       "runtime": "native",
-      "version": "6.1.13",
-      "base": "https://github.com/oxrion/protection-releases/releases/download/v6.1.13",
+      "version": "6.1.14",
+      "base": "https://github.com/oxrion/protection-releases/releases/download/v6.1.14",
       "artifacts": {
         "linux-x64": {
           "file": "recovery-linux-x64",
-          "sha256": "11e3248f9e0ea0dab198a902b8877a5c35f4acdc3d7ba25507e10b30ee47b6eb"
+          "sha256": "502bfffbb28b3f05449940c6448b50577160ff77e72b9b26015d0bad3006a3e1"
         },
         "macos-arm64": {
           "file": "recovery-macos-arm64",
-          "sha256": "7c6bed972ebe641f0f0fb21e270f4558942bda99cf42e3aa28c9aeb76599e48c"
+          "sha256": "27f05d173561c8d4a0e717f4202467669534020c55531ff4fd095cd29f74ccb9"
         },
         "macos-x64": {
           "file": "recovery-macos-x64",
-          "sha256": "8e07281a20fb596a174582a1eac26852a2f53227c07207bfd96d8dcfbd2853cf"
+          "sha256": "a934e3e8fdee9fe62292e386d604998b134f5f226bfc87f85103669c85a9412e"
         },
         "windows-x64": {
           "file": "recovery-windows-x64.exe",
-          "sha256": "b2a27a46aab33a14eea1493ca1afb31dbe84e75b4db45d93a6e5e69b562a9e51"
+          "sha256": "3345395d3da9830cefdb28cce75dfdb831cd5461b47837a17f8cc43c4312034c"
         }
       }
     }
